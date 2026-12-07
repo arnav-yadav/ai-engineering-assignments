@@ -1,0 +1,23 @@
+{
+  "name": "assignment-submissions",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "w1:01": "node week-1/01-customer-support/index.js",
+    "w1:02": "node week-1/02-interview-evaluator/index.js",
+    "w1:03": "node week-1/03-career-research/index.js",
+    "w1:04": "node week-1/04-university-helpdesk/index.js",
+    "w1:05": "node week-1/05-expense-assistant/index.js",
+    "w1:06": "node week-1/06-shopping-advisor/index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@langchain/core": "^1.5.1",
+    "@langchain/google": "^0.2.17",
+    "@langchain/tavily": "^1.2.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.1.0",
+    "langchain": "^1.6.8",
+    "zod": "^4.6.7"
+  }
+}
